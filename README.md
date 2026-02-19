@@ -84,5 +84,5 @@ To contribute:
 This project is licensed under the MIT License.
 
 ```bash
-git clone
+git clone https://github.com/abhinavchaudhary607/LocalPro.git
 ```
